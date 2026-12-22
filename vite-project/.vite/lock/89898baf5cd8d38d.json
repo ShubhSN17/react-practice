@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/piro_rush/MIRAAI/Learning/React/vite-project",
+  "configFile": null,
+  "mode": "development",
+  "pid": 56766,
+  "startTime": "darwin:Tue Dec 22 15:58:36 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
